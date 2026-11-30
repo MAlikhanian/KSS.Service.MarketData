@@ -373,3 +373,4 @@ nuget.config
 !nuget.config.example
 # Database scripts live in the private KSS.Database repo
 /database/
+CLAUDE.md
